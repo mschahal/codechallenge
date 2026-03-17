@@ -18,7 +18,7 @@ namespace Code.Application.Customers.Commands
 
     public class CreateCustomerCommandHandler : IRequestHandler<CreateCustomerCommand, int>
     {
-        private readonly CustomerContext _context;
+        private readonly CustomerContext _context12;
 
         public CreateCustomerCommandHandler(CustomerContext context)
         {
