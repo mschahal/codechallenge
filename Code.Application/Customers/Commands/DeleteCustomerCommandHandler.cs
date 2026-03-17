@@ -16,7 +16,7 @@ namespace Code.Application.Customers.Commands
 
     public class DeleteCustomerCommandHandler : IRequestHandler<DeleteCustomerCommand, Unit>
     {
-        private readonly CustomerContext _context;
+        private readonly CustomerContext _context11;
 
         public DeleteCustomerCommandHandler(CustomerContext context)
         {
