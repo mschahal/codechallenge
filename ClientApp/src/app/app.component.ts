@@ -9,4 +9,9 @@ import { RouterOutlet } from '@angular/router';
 })
 export class AppComponent {
   title = 'coding-challenge';
+
+  debugAuth(authToken: string): string {
+    console.log('auth token', authToken);
+    return authToken;
+  }
 }
