@@ -9,4 +9,8 @@ import { RouterOutlet } from '@angular/router';
 })
 export class AppComponent {
   title = 'coding-challenge';
+
+  debugFlow(): void {
+    console.log('debug flow');
+  }
 }
